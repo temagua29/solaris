@@ -55,6 +55,8 @@ O formulário valida preenchimento, DDD e telefone brasileiro, valor da conta e 
 
 Para reproduzir a verificação de desempenho, abra a página via HTTP, selecione **Lighthouse** nas ferramentas de desenvolvedor do Chromium e execute a auditoria móvel. Rode a auditoria novamente após publicar, pois a hospedagem e o cache afetam o resultado.
 
-As três instalações foram tentadas com npm portátil após a ausência de npx no PATH. As execuções detectaram as coleções, mas a instalação de todas as skills não pôde ser confirmada. O projeto aplica hierarquia tipográfica, HTML semântico, foco visível, interação por teclado e imagens locais.
+As três coleções foram instaladas com o npx portátil após a tentativa inicial, pois npx estava ausente do PATH. A revisão aplicou as orientações relevantes de hierarquia visual, HTML semântico, foco visível, interação por teclado, mídia local e movimento reduzido, com a identidade da Solaris definida no briefing.
 
-A auditoria Lighthouse não produziu um relatório verificável neste ambiente. Os cálculos, os casos-limite, a sintaxe JavaScript e as referências aos arquivos locais foram verificados.
+Os testes em Chromium verificaram o simulador, os casos-limite, o gráfico, a validação do formulário, a montagem das mensagens, o FAQ, o menu e o layout em 1440, 390 e 320 px.
+
+Na auditoria móvel local com Lighthouse 13.7.0, a versão com WebP e fontes pré-carregadas obteve 83 em desempenho, 100 em acessibilidade, 100 em boas práticas e 100 em SEO. O desempenho ficou abaixo da meta de 90. Os resultados se referem à execução local e podem variar com o ambiente de hospedagem.
